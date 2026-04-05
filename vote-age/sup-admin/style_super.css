@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #1a5c2e;
+    overflow-x: hidden;
+}
+
+.danger-bg {
+    width: 100%;
+    min-height: 100vh;
+    background: url('../images/Iam%20arr.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+}
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(26, 92, 46, 0.75) 0%, rgba(139, 0, 0, 0.3) 100%);
+    backdrop-filter: blur(4px);
+    z-index: 1;
+}
+
+.stamp-danger {
+    position: absolute;
+    border: 3px dashed rgba(220, 20, 20, 0.4);
+    color: rgba(220, 20, 20, 0.4);
+    padding: 12px 24px;
+    font-weight: 900;
+    font-size: 1.2rem;
+    transform: rotate(-15deg);
+    border-radius: 8px;
+    letter-spacing: 2px;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.top-left {
+    top: 30px;
+    left: 30px;
+}
+
+.bottom-right {
+    bottom: 30px;
+    right: 30px;
+}
+
+.stamp-danger i {
+    margin: 0 5px;
+}
+
+.super-card {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(135deg, rgba(37, 56, 88, 0.95) 0%, rgba(26, 40, 60, 0.95) 100%);
+    width: 100%;
+    max-width: 450px;
+    padding: 20px 40px 50px 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7), 0 0 50px rgba(220, 20, 20, 0.2);
+    border: 2px solid rgba(220, 20, 20, 0.3);
+    backdrop-filter: blur(10px);
+    animation: slideUp 0.6s ease-out;
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-header-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.edit-icon {
+    order: 1;
+    flex-shrink: 0;
+}
+
+.danger-indicator {
+    order: 2;
+    flex-grow: 1;
+    margin: 0 10px;
+}
+
+.home-icon {
+    order: 3;
+    flex-shrink: 0;
+}
+
+.home-icon, .edit-icon {
+    color: white;
+    background: linear-gradient(to right, #8db542, #1a5c2e);
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(141, 181, 66, 0.3);
+}
+
+.home-icon:hover, .edit-icon:hover {
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 6px 20px rgba(141, 181, 66, 0.5);
+}
+
+.danger-indicator {
+    background: rgba(220, 20, 20, 0.2);
+    color: #ff4444;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 1px solid rgba(220, 20, 20, 0.5);
+    letter-spacing: 1px;
+}
+
+.danger-indicator i {
+    animation: pulse-danger 2s infinite;
+}
+
+@keyframes pulse-danger {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.logo-super {
+    width: 100px;
+    height: 100px;
+    margin: 10px auto 20px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+    animation: rotate 0.8s ease-out;
+}
+
+@keyframes rotate {
+    from {
+        opacity: 0;
+        transform: scale(0.8) rotateY(20deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotateY(0deg);
+    }
+}
+
+.super-card h2 {
+    font-size: 2rem;
+    margin: 15px 0;
+    background: linear-gradient(to right, #dc1414, #ff6666);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+    font-weight: 900;
+}
+
+.warning-badge {
+    background: rgba(220, 20, 20, 0.1);
+    border: 2px solid rgba(220, 20, 20, 0.5);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: #ff6666;
+}
+
+.warning-badge i {
+    margin: 0 8px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.warning-badge p {
+    margin: 8px 0 0 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.lock-icon-container {
+    margin-top: 20px;
+}
+
+.lock-box {
+    background: linear-gradient(135deg, rgba(255, 100, 100, 0.15) 0%, rgba(220, 20, 20, 0.15) 100%);
+    color: #ff6666;
+    display: inline-block;
+    padding: 20px 25px;
+    border-radius: 15px;
+    font-size: 2.5rem;
+    border: 2px solid rgba(220, 20, 20, 0.4);
+    margin: 15px 0;
+    animation: lockShake 3s infinite;
+}
+
+@keyframes lockShake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+}
+
+.super-form {
+    margin-top: 30px;
+}
+
+.input-wrapper {
+    display: flex;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(220, 20, 20, 0.4);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    align-items: center;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper:focus-within {
+    background: rgba(220, 20, 20, 0.1);
+    border-color: rgba(220, 20, 20, 0.8);
+    box-shadow: 0 0 25px rgba(220, 20, 20, 0.25);
+}
+
+.input-wrapper:hover {
+    border-color: rgba(220, 20, 20, 0.6);
+}
+
+.icon-box-super {
+    background: linear-gradient(to right, #dc1414, #ff6666);
+    color: white;
+    padding: 14px 16px;
+    border-right: 1px solid rgba(220, 20, 20, 0.3);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.input-wrapper input {
+    border: none;
+    padding: 14px 16px;
+    width: 100%;
+    outline: none;
+    font-size: 0.95rem;
+    background: transparent;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.input-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.input-wrapper input:focus {
+    background: rgba(220, 20, 20, 0.05);
+}
+
+.toggle-eye {
+    padding: 0 14px;
+    color: #ff6666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.toggle-eye:hover {
+    color: #ff9999;
+    transform: scale(1.2);
+}
+
+.btn-confirm {
+    width: 100%;
+    background: linear-gradient(to right, #dc1414, #8b0000);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 6px 20px rgba(220, 20, 20, 0.4);
+    letter-spacing: 1.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-confirm::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-confirm:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 35px rgba(220, 20, 20, 0.6), 0 0 25px rgba(220, 20, 20, 0.3);
+}
+
+.btn-confirm:hover::before {
+    left: 100%;
+}
+
+.btn-confirm:active {
+    transform: translateY(-1px);
+}
+
+.card-footer-super {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(220, 20, 20, 0.2);
+}
+
+.security-note {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+    font-weight: 500;
+}
+
+.security-note i {
+    color: #ff6666;
+    margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .super-card {
+        padding: 35px 25px;
+        max-width: 95%;
+    }
+    
+    .stamp-danger {
+        font-size: 0.9rem;
+        padding: 10px 18px;
+    }
+    
+    .super-card h2 {
+        font-size: 1.5rem;
+    }
+    
+    .logo-super {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .lock-box {
+        font-size: 2rem;
+        padding: 15px 20px;
+    }
+    
+    .input-wrapper {
+        margin-bottom: 15px;
+    }
+    
+    .warning-badge {
+        font-size: 0.8rem;
+        padding: 12px;
+    }
+    
+    .btn-confirm {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,220 @@
+/* Variables et Reset */
+:root {
+    --bg-dark: #1e2a38;
+    --bg-darker: #2c3e50;
+    --accent-primary: #8db542;
+    --accent-light: #b4cc42;
+    --text-primary: rgba(255, 255, 255, 0.95);
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.dedit-container {
+    min-height: 100%;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-darker) 100%);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+}
+
+/* Home Button */
+.home-btn-dedit {
+    position: sticky;
+    top: 20px;
+    left: auto;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: rgba(141, 181, 66, 0.2);
+    border: 1px solid rgba(141, 181, 66, 0.4);
+    color: var(--accent-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    z-index: 100;
+    margin-bottom: 20px;
+    align-self: flex-end;
+}
+
+.home-btn-dedit:hover {
+    background: rgba(141, 181, 66, 0.3);
+    border-color: rgba(141, 181, 66, 0.6);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(141, 181, 66, 0.2);
+}
+
+/* Header */
+.dedit-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dedit-header h1 {
+    font-size: 2rem;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.dedit-header h1 i {
+    color: var(--accent-primary);
+}
+
+.dedit-header p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+/* Grid Layout */
+.dedit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 900px;
+}
+
+/* Sections */
+.dedit-section {
+    background: linear-gradient(135deg, rgba(30, 42, 56, 0.5) 0%, rgba(44, 62, 80, 0.5) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.dedit-section:hover {
+    border-color: rgba(141, 181, 66, 0.3);
+    background: linear-gradient(135deg, rgba(30, 42, 56, 0.6) 0%, rgba(44, 62, 80, 0.6) 100%);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(141, 181, 66, 0.2);
+}
+
+.section-header i {
+    font-size: 1.5rem;
+    color: var(--accent-primary);
+}
+
+.section-header h2 {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Buttons */
+.dedit-btn {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dedit-btn:last-child {
+    margin-bottom: 0;
+}
+
+.dedit-btn i {
+    font-size: 1rem;
+}
+
+/* Primary Button */
+.dedit-btn.primary {
+    background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-light) 100%);
+    color: var(--bg-dark);
+}
+
+.dedit-btn.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(141, 181, 66, 0.4);
+}
+
+.dedit-btn.primary:active {
+    transform: translateY(0);
+}
+
+/* Secondary Button */
+.dedit-btn.secondary {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-primary);
+}
+
+.dedit-btn.secondary:hover {
+    background: rgba(141, 181, 66, 0.15);
+    border-color: rgba(141, 181, 66, 0.4);
+    color: var(--text-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dedit-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 100%;
+    }
+
+    .dedit-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .dedit-section {
+        padding: 20px;
+    }
+
+    .home-btn-dedit {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        margin-bottom: 0;
+    }
+
+    .dedit-container {
+        padding-top: 80px;
+    }
+}
+
+.dedit-btn:hover {
+    background: #c2cfdf;
+    transform: scale(1.02);
+}

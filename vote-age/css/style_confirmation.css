@@ -1,0 +1,80 @@
+body, html {
+    margin: 0;
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.confirm-bg {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e2a38 0%, #2c3e50 100%); /* Fond sombre des admins */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.confirm-card {
+    background: #38b449; /* Vert IAM de ta page de connexion */
+    padding: 50px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    color: white;
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #e9e531; /* Jaune bouton */
+    margin-bottom: 20px;
+    animation: bounce 1s ease;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.info-message {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.warning-text {
+    color: #1e1e1e;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+    margin: 15px 0;
+}
+
+.btn-exit {
+    display: inline-block;
+    background: #1e1e1e;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.btn-exit:hover {
+    transform: scale(1.05);
+}
+
+@keyframes bounce {
+    0% { transform: scale(0); }
+    70% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}

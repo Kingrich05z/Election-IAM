@@ -1,0 +1,78 @@
+body, html {
+    margin: 0;
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.edit-bg {
+    height: 100%;
+    background: radial-gradient(circle at center, #2c7a7b 0%, #1a4e4f 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.edit-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.back-btn {
+    background: #334e58;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.edit-header h1 {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+.settings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Style commun des boutons */
+.setting-item {
+    background: #4a6274; /* Couleur gris-bleu de ta maquette */
+    color: white;
+    border: none;
+    padding: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.setting-item:hover {
+    background: #5a7284;
+    transform: translateY(-2px);
+}
+
+/* Formes spécifiques */
+.pill {
+    border-radius: 50px;
+}
+
+.rect {
+    border-radius: 5px;
+}
